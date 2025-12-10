@@ -1,0 +1,17 @@
+name: Ej1 Workflow
+
+on: push
+  
+jobs:
+  testear_codigo:
+    runs-on: ubuntu-latest
+      
+    steps:
+      - name: Bajar codigo
+        uses: actions/checkout@v5
+          
+      - name: Instalar pytest
+        run: pip install pytest
+          
+      - name: Ejecutar test
+        run: pytest test.py
