@@ -5,7 +5,7 @@ def test_getbalance():
     obj.set_balance(20)
     assert obj.get_balance() == 20
 
-def test_removebalance():
+def test_removebalance()
     obj = Wallet(50)
     obj.remove_balance(20)
     assert obj.get_balance() == 30
