@@ -1,0 +1,14 @@
+name: Pull Request desde todas las ramas
+
+on: pull_request
+
+jobs:
+  calidad_del_codigo:
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+    steps:
+      - name: calidad
+        uses: advanced-security/python-lint-code-scanning-action@v1
+        with:
+          linter: pylint

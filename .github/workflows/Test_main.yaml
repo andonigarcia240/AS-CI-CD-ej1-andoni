@@ -1,6 +1,8 @@
-name: Ej1 Workflow
+name: Test solo main
 
-on: push
+on: 
+ push:
+   - main
   
 jobs:
   testear_codigo:
