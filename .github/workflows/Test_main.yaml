@@ -2,7 +2,8 @@ name: Test solo main
 
 on: 
  push:
-   - main
+   branches:
+     - main
   
 jobs:
   testear_codigo:
